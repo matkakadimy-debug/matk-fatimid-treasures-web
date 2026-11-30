@@ -414,6 +414,9 @@ html.iosSafari,html.iosSafari body{overflow-y:auto!important;overflow-x:hidden;-
 
 /* V43.3: fixed visual viewport, no document scrolling */
 html,body,html.iosSafari,html.iosSafari body{width:100%;height:100%;overflow:hidden!important;overscroll-behavior:none}body{position:fixed;inset:0}#stage{inset:auto;left:0;top:0;max-width:100%;touch-action:none}#iosPad,#iosSwipe{display:none!important}.overlay{width:100%;height:100%;position:absolute;inset:0}
+
+/* V43.4 stable controls */
+.mobileWide.side #bottombar .tbtn.big{width:var(--jump-size,112px);height:var(--jump-size,112px)}.mobileWide.side #bottombar .tbtn.big .jumpTxt{font-size:24px}.mobileWide.side #stick{min-width:104px;min-height:104px;flex-shrink:0;transform:none!important}.mobileWide #topbar{height:40px}#stick,#knob{transition:none!important}#stick>*{pointer-events:none}
 </style></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></symbol>
 <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M7 2v11h3v9l7-12h-4l4-8z"/></symbol>
@@ -621,4 +624,4 @@ html,body,html.iosSafari,html.iosSafari body{width:100%;height:100%;overflow:hid
 <div id="rotate"><svg viewBox="0 0 48 48"><rect x="14" y="4" width="20" height="40" rx="4"/><path d="M22 38h4"/></svg><div>قلّب جهازك أفقيًا<br>لتلعب بشكل أوضح وأمتع</div><button class="btn sm" id="rotateOk" style="font-family:inherit">أكمل هكذا</button></div>
 
 <audio id="ambientAudio" preload="none" loop></audio>
-<script src="compat-v43-2.js"></script><script src="input-v43-2.js"></script><script src="game-ios-v43-3.min.js"></script><script src="offline-v43-1.js"></script><script src="rights-ui.js"></script></body></html>
+<script src="compat-v43-2.js"></script><script src="input-v43-2.js"></script><script src="game-ios-v43-4.min.js"></script><script src="offline-v43-1.js"></script><script src="rights-ui.js"></script></body></html>
