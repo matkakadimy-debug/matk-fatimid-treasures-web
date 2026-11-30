@@ -35,6 +35,8 @@ jobs:
           assert (root/'index.html').is_file()
           print('Verified',len(m['files']),'media assets')
           PY
+      - name: Apply tested viewport update
+        run: cp patch/* _site/
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
