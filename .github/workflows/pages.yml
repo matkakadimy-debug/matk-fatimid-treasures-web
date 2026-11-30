@@ -21,7 +21,7 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Reconstruct and verify runtime
         run: |
-          cat release/runtime.zip.part* > /tmp/runtime.zip
+          cat release/runtime.chunk* > /tmp/runtime.zip
           echo "0a7a781e5f2f74fbdad743ac65defa3d4f2a4c16ad1eb47d5ede715abaace0fd  /tmp/runtime.zip" | sha256sum -c -
           mkdir _site
           unzip -q /tmp/runtime.zip -d _site
