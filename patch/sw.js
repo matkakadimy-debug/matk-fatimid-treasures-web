@@ -1,9 +1,9 @@
 /* MATK Academy · Fatimid Treasures — Service Worker. VERSION is replaced at build time. */
 'use strict';
-const VER = 'v43-5-audio-next';
+const VER = 'v43-6-screen-audio';
 const SHELL = 'matk-shell-' + VER;      // versioned: index.html, manifest, icons, assets.json
 const ASSETS = 'matk-assets-v42-rights-v1';        // content-addressed media (file names are hashes) — survives updates
-const CORE = ["index.html", "manifest.webmanifest", "icon180.png", "icon192.png", "icon512.png", "assets.json", "matk-whatsapp-preview.jpg", "rights.html", "rights-ui.js", "game-ios-v43-5.min.js", "offline-v43-1.js", "compat-v43-2.js", "input-v43-2.js"];
+const CORE = ["index.html", "manifest.webmanifest", "icon180.png", "icon192.png", "icon512.png", "assets.json", "matk-whatsapp-preview.jpg", "rights.html", "rights-ui.js", "game-ios-v43-6.min.js", "offline-v43-1.js", "compat-v43-2.js", "input-v43-2.js"];
 const INDEX = new URL('index.html', self.registration.scope).href;
 
 /* A response that came through a redirect (e.g. Cloudflare Pages: /index.html -> /) must never be stored or returned as-is:
